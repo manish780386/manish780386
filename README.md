@@ -39,11 +39,11 @@ class Manish:
     role       = "Full Stack Developer"
     experience = "1.5 years"
     education  = "B.Tech CSE (Cyber Security) @ SVVV"
-    cgpa       = "8.6 / 10"
+    cgpa       = "8.60 / 10"
     graduating = "June 2027"
     location   = "Indore, MP, India"
     stack      = ["React", "Django", "PostgreSQL",
-                  "Redis", "Docker", "AWS"]
+                  "DevOps", "AI","Docker", "AWS"]
     motto      = "Ship products. Solve problems."
 ```
 
