@@ -37,8 +37,8 @@
 class Manish:
     name       = "Manish Dange"
     role       = "Full Stack Developer"
-    experience = "1.5 years"
-    education  = "B.Tech CSE (Cyber Security) @ SVVV"
+    experience = "2.0years"
+    education  = "B.Tech CSE @ SVVV"
     cgpa       = "8.60 / 10"
     graduating = "June 2027"
     location   = "Indore, MP, India"
