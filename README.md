@@ -5,7 +5,7 @@
 # 👋 Hi, I'm Manish Dange
 
 <a href="https://github.com/manish780386">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=50&lines=Building+production-grade+web+apps;React+%2B+Django+Full+Stack+Developer;Cyber+Security+Enthusiast;AI%2FML+Integration+Developer;600%2B+DSA+Problems+Solved" alt="Typing animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=50&lines=Building+production-grade+web+apps;React+%2B+Django+Full+Stack+Developer;Cyber+Security+Enthusiast;AI%2FML+Integration+Developer;800%2B+DSA+Problems+Solved" alt="Typing animation" />
 </a>
 
 <br/>
